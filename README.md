@@ -8,10 +8,9 @@ O objetivo do projeto é criar uma interface moderna, simples e responsiva para 
 
  Tecnologias Utilizadas
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
+- HTML
+- CSS
+  
 
 ---
 
